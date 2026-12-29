@@ -5,11 +5,22 @@
   "main": "index.js",
   "scripts": {},
   "keywords": [],
-  "author": "Naveen Khunteta",
+  "author": "Y.E.",
   "license": "ISC",
   "type": "module",
   "devDependencies": {
-    "@playwright/test": "^1.61.1",
+    "@playwright/test": "^1.66.1",
     "@types/node": "^26.1.0"
-  }
+  },
+  "directories": {
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/mhitmhit/Automation_Labs_Playwright.git"
+  },
+  "bugs": {
+    "url": "https://github.com/mhitmhit/Automation_Labs_Playwright/issues"
+  },
+  "homepage": "https://github.com/mhitmhit/Automation_Labs_Playwright#readme"
 }
